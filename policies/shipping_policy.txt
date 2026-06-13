@@ -1,0 +1,59 @@
+NovaMart Shipping Policy
+========================
+Last updated: January 2025
+
+1. SHIPPING DESTINATIONS
+   NovaMart ships to all 50 US states and US territories. International shipping
+   is currently unavailable.
+
+2. PROCESSING TIME
+   Orders placed before 2:00 PM Eastern Time (Monday–Friday, excluding holidays)
+   are processed the same business day. Orders placed after 2:00 PM or on
+   weekends/holidays are processed the next business day.
+
+3. SHIPPING METHODS AND ESTIMATED DELIVERY TIMES
+
+   Standard Shipping (Free on orders over $50):
+   - Estimated delivery: 5–7 business days from ship date
+   - Carriers: USPS, FedEx Ground, UPS Ground
+
+   Expedited Shipping ($9.99):
+   - Estimated delivery: 2–3 business days from ship date
+   - Carriers: FedEx Express, UPS 2-Day
+
+   Overnight Shipping ($24.99):
+   - Estimated delivery: 1 business day from ship date (order must be placed
+     before 12:00 PM Eastern Time)
+   - Carriers: FedEx Priority Overnight, UPS Next Day Air
+
+4. SHIPPING COST FOR ORDERS UNDER $50
+   Standard shipping costs $5.99 for orders under $50.
+
+5. TRACKING
+   A tracking number is emailed to the address on file within 24 hours of
+   shipment. Tracking information may take up to 12 hours to update in the
+   carrier's system after the initial scan.
+
+6. DELAYED SHIPMENTS
+   NovaMart is not responsible for carrier delays due to weather, natural
+   disasters, or other force majeure events. If your order is delayed beyond
+   the estimated window by more than 3 business days, please contact our
+   support team and we will investigate with the carrier.
+
+7. LOST PACKAGES
+   If your tracking shows "delivered" but you have not received the package:
+   a. Check with neighbors and in all common areas of your address.
+   b. Wait 24 hours — carriers occasionally mark packages as delivered early.
+   c. Contact the carrier directly with your tracking number.
+   d. If unresolved after 48 hours, contact NovaMart Support with your order
+      ID. We will file a carrier claim. Resolution typically takes 5–10 business
+      days. NovaMart will reship or refund verified lost packages.
+
+8. INCORRECT ADDRESS
+   If an order is shipped to an address provided incorrectly by the customer,
+   NovaMart is not liable for non-delivery. The customer may be charged a
+   re-shipping fee.
+
+9. PO BOXES AND APO/FPO
+   We ship to PO Boxes and APO/FPO addresses via USPS Priority Mail.
+   Expedited and Overnight options are not available for these addresses.

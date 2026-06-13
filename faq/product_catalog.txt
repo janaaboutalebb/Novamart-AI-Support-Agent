@@ -1,0 +1,86 @@
+NovaMart Product Catalog — Selected Items
+==========================================
+
+1. NovaMart Wireless Earbuds Pro | SKU: NM-WEP-001 | $79.99
+   Category: Electronics
+   Description: True wireless earbuds with active noise cancellation,
+   Bluetooth 5.3, 8-hour battery + 24-hour charging case. IPX5 water
+   resistance. Touch controls. Compatible with iOS, Android, Windows, Mac.
+   Dimensions: 22mm x 18mm (each earbud). Case: 60mm x 45mm x 30mm.
+   Weight: 5.4g per earbud. Colors: Midnight Black, Pearl White, Sky Blue.
+
+2. UltraView 4K Monitor 27" | SKU: NM-MON-002 | $349.99
+   Category: Electronics
+   Description: 27-inch IPS 4K (3840x2160) monitor, 144Hz refresh rate,
+   HDR400, 95% DCI-P3 color gamut, 1ms response time (MPRT). Ports: HDMI
+   2.1, DisplayPort 1.4, 2x USB-A 3.0. Built-in KVM switch. Height, tilt,
+   and swivel adjustable stand. VESA 100x100mm compatible.
+
+3. ErgoPeak Standing Desk | SKU: NM-DSK-003 | $499.99
+   Category: Furniture
+   Description: Electric height-adjustable desk, range 24"–50", dual-motor
+   system, anti-collision technology, 3 programmable presets. Desktop
+   dimensions: 60" x 30". Load capacity: 350 lbs. Cable management tray
+   included. Frame color: Silver or Black. Desktop: Walnut or White Matte.
+
+4. CloudStep Running Shoes | SKU: NM-SHO-004 | $129.99
+   Category: Footwear
+   Description: Lightweight neutral running shoe with CloudFoam midsole,
+   responsive cushioning, breathable mesh upper. Available in Men's sizes
+   7–14 (including half sizes) and Women's sizes 5–12. Drop: 8mm.
+   Weight: 9.5oz (M10). Colors: Volt/Black, Arctic Grey, Coral/White.
+
+5. ArcLight Desk Lamp | SKU: NM-LMP-005 | $45.99
+   Category: Home
+   Description: LED desk lamp with 5 brightness levels, 3 color temperatures
+   (warm/natural/cool), USB-A charging port, memory function. Articulating
+   arm extends to 24 inches. Energy consumption: 12W. CRI 90+.
+
+6. FrostKeep Insulated Bottle | SKU: NM-BTL-006 | $34.99
+   Category: Kitchen
+   Description: 32oz vacuum-insulated stainless steel water bottle. Keeps
+   cold 24 hours, hot 12 hours. BPA-free. Wide mouth with leak-proof lid.
+   Dishwasher safe (lid hand-wash only). Colors: Slate, Sage, Terracotta,
+   Ink Blue.
+
+7. SwiftCharge 65W GaN Charger | SKU: NM-CHG-007 | $49.99
+   Category: Electronics
+   Description: 65W GaN (Gallium Nitride) wall charger, 3-port (2x USB-C
+   PD, 1x USB-A). Charges a MacBook Pro in ~1.5 hours. Foldable US prongs.
+   Compact: 1.7" x 1.7" x 1.2". Compatible with all USB-PD and Quick Charge
+   devices. Smart power distribution adjusts to connected devices.
+
+8. MeshBreeze Office Chair | SKU: NM-CHR-008 | $279.99
+   Category: Furniture
+   Description: Full-mesh ergonomic office chair. Weight capacity: 300 lbs.
+   Adjustable: seat height, lumbar support, 4D armrests, headrest. Recline
+   range 100°–135° with tension control. Seat dimensions: 20" x 18.5".
+   Back height: 23". Matte black aluminum base with PU casters.
+
+9. ThermoPress Coffee Maker | SKU: NM-COF-009 | $89.99
+   Category: Kitchen
+   Description: 12-cup drip coffee maker with stainless steel thermal carafe
+   (no warming plate needed). Programmable 24-hour timer. Brew strength
+   selector (regular/bold). Pause-and-pour feature. Self-cleaning cycle.
+   Water filter included.
+
+10. PixelSnap Webcam 1080p | SKU: NM-CAM-010 | $69.99
+    Category: Electronics
+    Description: 1080p/30fps USB webcam with auto-focus, built-in noise-
+    cancelling stereo microphones, 90-degree field of view. Works with Zoom,
+    Teams, Google Meet. Plug-and-play (no driver needed). Privacy cover
+    included. Clip mount fits monitors 0.4"–1.3" thick.
+
+11. ZenPad Drawing Tablet | SKU: NM-TAB-013 | $199.99
+    Category: Electronics
+    Description: 10x6.25 inch active area drawing tablet, 8192 pressure
+    levels, ±60° tilt recognition, 5080 LPI resolution, 266 PPS report
+    rate. Battery-free stylus. Compatible with Windows 10+, macOS 10.14+,
+    Linux. Works with Photoshop, Illustrator, Clip Studio Paint, Krita.
+
+12. EcoWeave Yoga Mat | SKU: NM-YGA-014 | $55.99
+    Category: Sports
+    Description: 6mm thick natural rubber yoga mat with moisture-wicking
+    microfiber top layer. Dimensions: 72" x 24". Non-slip bottom. Includes
+    carrying strap. Machine washable. Free of PVC, phthalates, and heavy
+    metals. Weight: 5.2 lbs. Colors: Sunrise, Forest, Ocean, Sand.

@@ -1,0 +1,39 @@
+# ── Core LLM & Agent Framework ──────────────────────────────────────────────
+langchain-groq==0.2.4
+langchain==0.3.25
+langchain-core==0.3.58
+langchain-community==0.3.23
+langchain-openai==0.3.16
+langgraph==0.4.3
+
+# ── Vector Store ─────────────────────────────────────────────────────────────
+chromadb==0.6.3
+sentence-transformers==3.4.1
+
+# ── Sparse / Hybrid Retrieval ────────────────────────────────────────────────
+rank-bm25==0.2.2
+
+# ── Reranking ────────────────────────────────────────────────────────────────
+flashrank==0.2.9
+
+# ── Evaluation ───────────────────────────────────────────────────────────────
+ragas==0.2.15
+datasets==3.5.0
+
+# ── Synthetic Data ───────────────────────────────────────────────────────────
+faker==37.1.0
+
+# ── API & Frontend ───────────────────────────────────────────────────────────
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+streamlit==1.44.1
+httpx==0.28.1
+
+# ── Utilities ────────────────────────────────────────────────────────────────
+python-dotenv==1.1.0
+pydantic==2.11.3
+pandas==2.2.3
+numpy==2.2.4
+tqdm==4.67.1
+loguru==0.7.3
+nest-asyncio==1.6.0
